@@ -6,6 +6,9 @@ Code and data for
 > *Flexible L-Estimation of the Enriched Truncated Exponentiated Generalized
 > Family of Distributions.* Working paper, 2026.
 
+Section, equation, table and figure numbers in this repository refer to
+arXiv:2612.xxxxx (v1).
+
 The paper develops L-estimators with Kumaraswamy weight functions for the
 ETELL (log-logistic baseline) and ETELN (lognormal baseline) members of the
 ETE-G family of Dankwa and Cooray (2026), and studies their efficiency,

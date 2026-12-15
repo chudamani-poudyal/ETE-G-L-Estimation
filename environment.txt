@@ -1,0 +1,16 @@
+Computational environment used to produce the files in results/
+================================================================
+
+Python      3.13.18
+NumPy       2.5.3
+SciPy       1.18.1
+pandas      3.0.5
+Matplotlib  3.11.2
+
+Platform    Linux 6.18 x86_64 (glibc 2.39)
+CPU         Intel Xeon @ 2.10 GHz, 2 cores
+
+Random numbers: numpy.random.default_rng (PCG64) with the seeds stated in
+simulation.py and real_data_analysis.py.  Results are reproduced exactly
+with the versions above; other NumPy/SciPy versions can change the last
+digits of optimizer output and Monte Carlo summaries.

@@ -7,7 +7,7 @@ Code and data for
 > Family of Distributions.* Working paper, 2026.
 
 Section, equation, table and figure numbers in this repository refer to
-arXiv:2612.xxxxx (v1).
+the arXiv version of the paper (v1, December 2026).
 
 The paper develops L-estimators with Kumaraswamy weight functions for the
 ETELL (log-logistic baseline) and ETELN (lognormal baseline) members of the

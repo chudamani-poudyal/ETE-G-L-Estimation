@@ -39,19 +39,43 @@ does not change the files used in the paper.
 
 ## Repository structure
 
-| File | Purpose |
-|---|---|
-| `functions.py` | Core library: ETELL/ETELN distribution, quantile, sampling, VaR and CTE; Kumaraswamy weights; population L-moments, κ(β) and ρ(β); asymptotic covariance, Fisher information, ARE, influence functions and gross-error sensitivities; Strategy I, Strategy II and maximum likelihood estimators; KS and CvM statistics |
-| `are.py` | Asymptotic relative efficiencies (Tables 1–2) |
-| `robustness.py` | Gross-error sensitivities (Table 3); Corollary 1; Condition (S), monotonicity of κ and the sign of ρ′ (Section 4.4) |
-| `simulation.py` | Simulation studies: uncontaminated samples (Table 4), contamination (Table 5), weights with b ≤ 1/2 (Tables 8–9) |
-| `real_data_analysis.py` | Norwegian fire claims: full sample with bootstrap goodness-of-fit tests (Section 6.1), 50-claim subsample (Table 6), risk measures (Table 7), Corollary 2 |
-| `tables_figures.py` | LaTeX rows of Tables 1–9 (`results/latex/`) and Figures 1–2 (`figures/`) |
-| `run_all.py` | Runs all scripts in order |
-| `data/` | Claims data and the 50-claim subsample (see `data/README.md`) |
-| `results/` | Output files used in the paper |
-| `figures/` | Figures 1–2 |
-
+```
+ETE-G-L-Estimation/
+│
+├── README.md
+├── LICENSE
+├── requirements.txt                  # Python packages
+├── environment.txt                   # versions used for the results
+│
+├── functions.py                      # Core library: distributions, weights, estimators,
+│                                     #   ARE, influence functions, VaR/CTE, KS/CvM
+├── are.py                            # Tables 1-2: asymptotic relative efficiency
+├── robustness.py                     # Table 3, Corollary 1, Section 4.4 checks
+├── simulation.py                     # Tables 4, 5, 8, 9: simulation studies
+├── real_data_analysis.py             # Section 6, Tables 6-7: Norwegian fire claims
+├── tables_figures.py                 # LaTeX tables and Figures 1-2
+├── run_all.py                        # Runs everything in order
+│
+├── data/
+│   ├── README.md                     # Source, citation, subsample construction
+│   ├── norwegianfire.csv             # 9,181 claims, 1972-1992 (kNOK)
+│   └── subsample_n50.csv             # 50-claim subsample of Section 6.2
+│
+├── results/                          # Saved outputs used in the paper
+│   ├── are.json
+│   ├── robustness.json
+│   ├── table4_clean.json
+│   ├── table5_contamination.json
+│   ├── tables8_9_small_b.json
+│   ├── real_data.json
+│   └── latex/                        # LaTeX rows of Tables 1-9
+│       ├── table1.tex
+│       └── ...  table9.tex
+│
+└── figures/
+    ├── IF_ETELL.pdf                  # Figure 1
+    └── QQ_ETELL_n50.pdf              # Figure 2
+```
 ## Where each result comes from
 
 | Paper | Script | Output | Run time* |

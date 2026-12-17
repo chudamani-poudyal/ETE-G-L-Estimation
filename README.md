@@ -2,9 +2,9 @@
 
 Code and data for
 
-> Amina Issoufou Anaroua and Chudamani Poudyal.
+> Amina Issoufou Anaroua and Chudamani Poudyal (2026).
 > *Flexible L-Estimation of the Enriched Truncated Exponentiated Generalized
-> Family of Distributions.* Working paper, 2026.
+> Family of Distributions.* arXiv:2612.25615.
 
 Section, equation, table and figure numbers in this repository refer to
 the arXiv version of the paper (v1, December 2026).

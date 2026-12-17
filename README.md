@@ -2,12 +2,14 @@
 
 Code and data for
 
+Code and data for
+
 > Amina Issoufou Anaroua and Chudamani Poudyal (2026).
 > *Flexible L-Estimation of the Enriched Truncated Exponentiated Generalized
-> Family of Distributions.* arXiv:2612.25615.
+> Family of Distributions.* [arXiv:2612.25615](https://arxiv.org/abs/2612.25615).
 
 Section, equation, table and figure numbers in this repository refer to
-the arXiv version of the paper (v1, December 2026).
+[arXiv:2612.25615](https://arxiv.org/abs/2612.25615).
 
 The paper develops L-estimators with Kumaraswamy weight functions for the
 ETELL (log-logistic baseline) and ETELN (lognormal baseline) members of the
